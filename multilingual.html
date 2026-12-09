@@ -9,7 +9,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#6366f1">
   <title>Multilingual Menu Support — Giuliomax Menu Builder Docs</title>
-  <meta name="description" content="Compatible with WPML, Polylang, TranslatePress and Multilingual Press. Per-language item labels and automatic RTL support for Arabic, Hebrew, and more.">
+  <meta name="description" content="Compatible with WPML, Polylang, TranslatePress and Multilingual Press. Per-language item labels that switch automatically with the page language.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://giulio001.github.io/multilingual.html">
 
@@ -28,7 +28,7 @@
   <meta property="og:site_name" content="Giuliomax Menu Builder Docs">
   <meta property="og:locale" content="en_GB">
   <meta property="og:title" content="Multilingual Menu Support — Giuliomax Menu Builder Docs">
-  <meta property="og:description" content="Compatible with WPML, Polylang, TranslatePress and Multilingual Press. Per-language item labels and automatic RTL support for Arabic, Hebrew, and more.">
+  <meta property="og:description" content="Compatible with WPML, Polylang, TranslatePress and Multilingual Press. Per-language item labels that switch automatically with the page language.">
   <meta property="og:url" content="https://giulio001.github.io/multilingual.html">
   <meta property="og:image" content="https://giulio001.github.io/assets/img/og-cover.png">
   <meta property="og:image:width" content="1200">
@@ -37,7 +37,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Multilingual Menu Support — Giuliomax Menu Builder Docs">
-  <meta name="twitter:description" content="Compatible with WPML, Polylang, TranslatePress and Multilingual Press. Per-language item labels and automatic RTL support for Arabic, Hebrew, and more.">
+  <meta name="twitter:description" content="Compatible with WPML, Polylang, TranslatePress and Multilingual Press. Per-language item labels that switch automatically with the page language.">
   <meta name="twitter:image" content="https://giulio001.github.io/assets/img/og-cover.png">
 
   <link rel="stylesheet" href="style.css">
@@ -66,13 +66,13 @@
       <a href="#how-it-works">How it works</a>
       <a href="#setup">Setting up labels per language</a>
       <a href="#detection">Supported plugins</a>
-      <a href="#rtl">RTL languages</a>
+      <a href="#rtl">Right-to-left languages</a>
       <a href="#strings">Translating plugin strings</a>
     </div>
 
     <h2 id="how-it-works">How it works</h2>
     <p>When a compatible multilingual plugin is active, <strong>Menu Builder</strong> automatically detects the available language list. In the <strong>Multilingual</strong> section of the admin panel, you can see the detected languages.</p>
-    <p>Each menu item in <strong>Menu Builder → Menu Structure</strong> gets a separate label field for every detected language. The frontend JavaScript reads the visitor's active language and displays the correct label — no page reload or separate menu required.</p>
+    <p>Each menu item in <strong>Menu Builder → Menu Structure</strong> gets a separate label field for every detected language. On the front end, MenuX reads the page language (the <code>lang</code> attribute your multilingual plugin sets on <code>&lt;html&gt;</code>) and shows the matching label — no separate menu required.</p>
 
     <div class="callout note">
       <span class="callout-icon">ℹ️</span>
@@ -98,17 +98,15 @@
       <li><strong>TranslatePress</strong> — detected via the <code>TRP_Translate_Press</code> class</li>
       <li><strong>Multilingual Press</strong> — detected via <code>mlp_get_available_languages()</code></li>
     </ul>
-    <p>If no multilingual plugin is active, the plugin uses the site's default locale.</p>
+    <p>If no multilingual plugin is active, every item still gets label fields for English, Italian and Russian, with your site's language listed first. Developers can change this list with the <code>menux_builtin_languages</code> filter.</p>
 
     <h2 id="rtl">RTL languages (Arabic, Hebrew, Persian, etc.)</h2>
-    <p>The plugin includes full RTL (right-to-left) support. When WordPress detects that the active language is RTL (via the <code>is_rtl()</code> function), MenuX automatically:</p>
+    <p>You can enter labels in any script, including Arabic, Hebrew and Persian. MenuX doesn't have a dedicated RTL mode, though: dropdown positions, drawer sides and icon placement are not mirrored automatically. On a right-to-left site:</p>
     <ul>
-      <li>Mirrors the menu layout (items flow right to left).</li>
-      <li>Flips dropdown positions (panels open to the left instead of right).</li>
-      <li>Flips the drawer direction (slides in from the right).</li>
-      <li>Reverses icon positions (cart icon, search icon).</li>
+      <li>Set <strong>Layout → Alignment</strong> and the logo position to suit a right-to-left reading order.</li>
+      <li>Choose <strong>Drawer Right</strong> as the mobile style if you want the drawer to slide in from the right.</li>
+      <li>Check the menu in the browser on an RTL page before going live.</li>
     </ul>
-    <p>No configuration is needed — RTL mode activates automatically based on the WordPress language setting.</p>
 
     <h2 id="strings">Translating plugin UI strings</h2>
     <p>The plugin's own UI strings (e.g. the "Close" label for the mobile menu button) are translation-ready via the standard WordPress <code>.po</code> / <code>.mo</code> file system.</p>

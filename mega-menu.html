@@ -106,14 +106,14 @@
     <ul>
       <li><strong>Add a column</strong> — click <em>+ Add Column</em>. Columns are laid out horizontally inside the panel.</li>
       <li><strong>Duplicate a column</strong> — click the duplicate icon on any column header to clone it (including all its items) and insert it right after the original. Disabled at the 4-column maximum.</li>
-      <li><strong>Reorder columns</strong> — drag the column handle left or right.</li>
-      <li><strong>Set column width</strong> — enter a percentage. Leave blank for equal distribution across all columns.</li>
+      <li><strong>Move items</strong> — drag an item to reorder it within a column or to move it into another column.</li>
+      <li><strong>Set column width</strong> — enter a percentage in <em>Width %</em>. Leave it on <em>auto</em> to share the space equally.</li>
       <li><strong>Set alignment</strong> — choose Left, Center, or Right for all items in the column.</li>
-      <li><strong>Delete a column</strong> — click the trash icon on the column header.</li>
+      <li><strong>Remove a column</strong> — click the <strong>×</strong> on the column header.</li>
     </ul>
 
     <h2 id="content">Column content types</h2>
-    <p>Each column holds one or more content blocks. Click <strong>+ Add item</strong> inside a column to choose a type:</p>
+    <p>Each column holds one or more content blocks. Click <strong>+ Add item</strong> inside a column to choose a type. Two shortcuts sit at the top of that menu: <strong>📄 Pages</strong> adds several of your pages at once (tick them in the order you want), and <strong>📰 Latest posts</strong> adds a ready-made dynamic list.</p>
     <p style="margin:2rem 0 2.5rem;"><img src="assets/img/mega-menu-editor.svg" width="880" height="590" alt="The MenuX column editor showing 4 columns, each built from Link, Heading, Divider, Image, Shortcode and Dynamic content blocks" style="display:block;width:100%;max-width:880px;height:auto;margin:0 auto;border:1px solid #e5e7eb;border-radius:12px;"></p>
 
     <div class="table-wrap">
@@ -124,13 +124,13 @@
         <tbody>
           <tr>
             <td><strong>Link</strong></td>
-            <td>A clickable link with an optional icon and description line.</td>
-            <td>Label, URL, Icon class, Description, Open in new tab</td>
+            <td>A clickable link with an optional icon and description line. Type in <em>Find a page or post</em> to link to your own content: the link keeps working even if that page's address changes.</td>
+            <td>Label, URL, Icon (with picker), Description, Open in new tab, colors</td>
           </tr>
           <tr>
             <td><strong>Heading</strong></td>
             <td>A non-clickable section label for grouping links visually.</td>
-            <td>Label, Icon class</td>
+            <td>Label, Icon</td>
           </tr>
           <tr>
             <td><strong>Divider</strong></td>
@@ -140,24 +140,24 @@
           <tr>
             <td><strong>Image</strong></td>
             <td>A full-width image block, optionally wrapped in a link. Pick from the WP Media Library or paste an external URL.</td>
-            <td>Image, Link URL, Width, Height, Open in new tab</td>
+            <td>Image, Link URL, Width %, Height %, Open in new tab</td>
           </tr>
           <tr>
             <td><strong>Shortcode</strong></td>
-            <td>Renders any shortcode inside the column — useful for contact forms, newsletters, product grids, or custom widgets.</td>
-            <td>Shortcode string</td>
+            <td>Renders any shortcode or HTML inside the column — useful for contact forms, newsletters, product grids, or custom widgets.</td>
+            <td>Shortcode / content</td>
           </tr>
           <tr>
             <td><strong>✨ Dynamic content</strong></td>
-            <td>An auto-updating list of links pulled from Recent posts or WooCommerce product categories — no manual upkeep as your content changes.</td>
-            <td>Source (Posts / Product categories), Count (1–20), Order by, optional "View all" link</td>
+            <td>An auto-updating list of links — your latest posts, your pages, any public post type, or WooCommerce product categories. It stays current as you publish, with no manual upkeep.</td>
+            <td>Source (Posts &amp; pages / WooCommerce product categories), Post type, How many (1–20), Order by, optional “View all →” link</td>
           </tr>
         </tbody>
       </table>
     </div>
 
     <h2 id="appearance">Per-item appearance</h2>
-    <p>Each mega menu panel has its own independent <strong>🎨 Appearance</strong> tab inside the editor modal. Changes apply only to that item’s panel and override the global defaults. Click <strong>↺ Reset to global defaults</strong> to clear all overrides for that item.</p>
+    <p>Each mega menu panel has its own <strong>🎨 Appearance</strong> settings inside the column editor. Changes apply only to that item’s panel and override the global settings. Click <strong>↺ Reset to global defaults</strong> to clear all overrides for that item.</p>
 
     <div class="table-wrap">
       <table>
@@ -171,15 +171,14 @@
           <tr><td><strong>Font size</strong></td><td>Base font size for all content inside the panel.</td></tr>
           <tr><td><strong>Link / Heading / Accent / Hover / Description / Divider color</strong></td><td>Full per-panel color control independent of the main Colors section.</td></tr>
           <tr><td><strong>Divider style</strong></td><td>Solid, dashed, or dotted.</td></tr>
-          <tr><td><strong>Open/close animation speed</strong></td><td>Duration of the panel transition (0–800 ms). Set to 0 for instant.</td></tr>
         </tbody>
       </table>
     </div>
 
     <h2 id="presets">Presets</h2>
-    <p>The <strong>✨ Presets</strong> tab inside the Appearance panel lets you load a complete column layout in one click. There are <strong>20 industry templates</strong> ready to go:</p>
-    <p>SaaS, E-Commerce, Agency, Restaurant, Travel, Healthcare, Real Estate, Law Firm, Finance, Fashion, Hotel, Nonprofit, Events, Automotive, Gaming, Fitness, Beauty &amp; Wellness, Tech Startup, Portfolio, and Education.</p>
-    <p>Presets populate both the column content <em>and</em> a matching color palette — so they look polished out of the box regardless of your main menu theme.</p>
+    <p>The <strong>Presets</strong> button in the column editor toolbar loads a complete mega menu in one click. There are <strong>28 templates</strong>:</p>
+    <p>SaaS Product, E-Commerce, Creative Agency, News &amp; Blog, Corporate, Restaurant, Travel &amp; Tourism, Online Learning, Healthcare, Real Estate, Fitness &amp; Wellness, Photography Studio, Law Firm, Finance &amp; Banking, Fashion &amp; Beauty, Hotel &amp; Resort, Nonprofit &amp; Charity, Events &amp; Conference, Automotive, Gaming &amp; Esports, Design Atelier, Support Center, Artisan Market, Culture Journal, Coffee &amp; Kitchen, Night Sessions, Coastal Escapes, and Developer Toolkit.</p>
+    <p>A preset fills in both the columns <em>and</em> a matching appearance (background, colors, spacing), so it looks polished regardless of your main menu theme. If the panel already has content, you are asked to confirm before it is replaced. Replace the sample links with your own before saving.</p>
 
     <h2 id="mobile">Mobile behavior</h2>
     <p>On mobile, tapping a mega menu item slides in a dedicated full-screen panel with a ← back button at the top — giving the experience a native app feel. Per-item background colors and fonts are neutralised on mobile so the links always render with the same clean style as the rest of the mobile menu.</p>
@@ -190,19 +189,27 @@
     </ul>
 
     <h2 id="global">Global settings</h2>
-    <p>These settings are found at the top of the <strong>Mega Menu</strong> panel and apply site-wide:</p>
+    <p>These settings are at the top of the <strong>Mega Menu</strong> panel and apply to every mega menu. To make one panel span the whole screen, tick <strong>Full width</strong> next to <strong>Edit columns</strong> in that item’s Submenu section.</p>
 
     <div class="table-wrap">
       <table>
         <thead><tr><th>Setting</th><th>Description</th></tr></thead>
         <tbody>
           <tr>
-            <td><strong>Full width</strong></td>
-            <td>Per-item checkbox, next to <strong>Edit columns</strong> in the item’s Submenu section, that makes the panel span the full viewport width.</td>
+            <td><strong>Max Width (px)</strong></td>
+            <td>Maximum width of every mega panel (400–2400 px); the panel is centered. Leave empty for no limit.</td>
           </tr>
           <tr>
-            <td><strong>Default link / heading / accent colors</strong></td>
-            <td>Site-wide color defaults for mega panel content. Per-item Appearance overrides take precedence.</td>
+            <td><strong>Border Radius (px)</strong></td>
+            <td>Corner rounding of the panels (0–40 px).</td>
+          </tr>
+          <tr>
+            <td><strong>Open Animation (ms)</strong></td>
+            <td>How long the panel takes to open (0–800 ms). Set 0 to open instantly.</td>
+          </tr>
+          <tr>
+            <td><strong>Mobile Layout</strong></td>
+            <td><em>Visible on mobile</em> or <em>Hidden on mobile</em> — see <a href="#mobile">Mobile behavior</a>.</td>
           </tr>
         </tbody>
       </table>

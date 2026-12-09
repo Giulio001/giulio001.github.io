@@ -76,23 +76,23 @@
     <h2 id="spacing">Spacing and alignment</h2>
     <p>In the <strong>Layout</strong> section you can control how the menu items are arranged:</p>
     <ul>
-      <li><strong>Alignment</strong> — where the items sit in the bar: start, center, end, space-between, or space-evenly.</li>
+      <li><strong>Alignment</strong> — where the items sit in the bar: left, center, right, space between, or space evenly.</li>
       <li><strong>Gap</strong> — the spacing between menu items.</li>
       <li><strong>Horizontal / vertical padding</strong> — the inner padding of the nav bar.</li>
       <li><strong>Container border radius</strong> — round the corners of the whole bar.</li>
-      <li><strong>Push last item</strong> — pin the final menu item to the opposite edge (handy for a “Contact” or “Login” call-to-action).</li>
+      <li><strong>Last menu item → Push right</strong> — pin the final menu item to the right edge, with its own text, hover and background colors (handy for a “Contact” or “Logout” button).</li>
     </ul>
 
     <h2 id="sticky">Sticky navigation</h2>
-    <p>Enable <strong>Sticky</strong> to keep the navigation bar fixed at the top of the screen as the visitor scrolls down the page.</p>
+    <p>Turn on <strong>Enable sticky</strong> to keep the navigation bar fixed at the top of the screen as the visitor scrolls down the page.</p>
     <div class="table-wrap">
       <table>
         <thead><tr><th>Option</th><th>Description</th></tr></thead>
         <tbody>
-          <tr><td><strong>Shrink on scroll</strong></td><td>The bar becomes more compact once the page is scrolled.</td></tr>
-          <tr><td><strong>Shadow</strong></td><td>Adds a drop shadow under the bar when it is stuck.</td></tr>
-          <tr><td><strong>Mirror layout</strong></td><td>Use a different alignment for the stuck state than the default state.</td></tr>
-          <tr><td><strong>Transition</strong></td><td>How smoothly the bar animates between states (in seconds).</td></tr>
+          <tr><td><strong>Match main menu</strong></td><td>On by default: the stuck bar looks like the normal one. Turn it off to give the sticky state its own background, padding and alignment.</td></tr>
+          <tr><td><strong>Shadow sticky</strong></td><td>Adds a drop shadow under the bar when it is stuck.</td></tr>
+          <tr><td><strong>Shrink on sticky</strong></td><td>Reduces the height, font size and logo once the bar is stuck.</td></tr>
+          <tr><td><strong>Transition duration</strong></td><td>How smoothly the bar fades between states (in seconds).</td></tr>
           <tr><td><strong>Z-index</strong></td><td>Stacking order, in case the bar needs to sit above other fixed elements.</td></tr>
         </tbody>
       </table>
@@ -114,14 +114,14 @@
 
     <h2 id="dropdown">Dropdown indicator</h2>
     <p>Items with a submenu can show a small indicator. Choose the shape — <strong>triangle</strong>, <strong>chevron</strong>, <strong>dot</strong>, or <strong>none</strong> — and optionally set its color, size, and whether it rotates when the dropdown opens.</p>
-    <p>The submenu dropdown panel itself is fully styleable in <strong>Style → Submenu Dropdown</strong>: border radius, horizontal and vertical padding, font size, font weight, and min-width. The hover color is computed adaptively from the submenu background, so it stays visible on both light and dark themes.</p>
+    <p>The dropdown panel itself is styled in <strong>Layout → Submenu dropdown</strong>: border radius, horizontal and vertical padding, font size, font weight, and min-width. The hover color is computed adaptively from the submenu background, so it stays visible on both light and dark themes.</p>
 
     <h2 id="scroll-spy">Scroll Spy</h2>
     <p>Scroll Spy automatically highlights the nav link corresponding to the section currently visible in the viewport as the visitor scrolls down a long page — a common pattern on documentation, landing pages, and one-page sites.</p>
     <ol class="steps">
-      <li>Enable <strong>Scroll Spy</strong> in <strong>Layout → Layout</strong>.</li>
+      <li>Enable <strong>Scroll Spy</strong> in the <strong>Layout</strong> section, and give each section of your page an <code>id</code> that matches a menu link (for example <code>#pricing</code>).</li>
       <li>Set a <strong>trigger offset</strong> (default 80 px) — the sticky bar height is added to this automatically at runtime.</li>
-      <li>Optionally enable <strong>Smooth scroll</strong> with History API hash updates and ARIA live region announcements for screen readers.</li>
+      <li>Optionally enable <strong>Smooth scroll</strong> so clicking an anchor link glides to its section.</li>
     </ol>
     <p>The last section on the page always activates when scrolled to the very bottom. Active-section links share the visual treatment defined in <strong>Colors → Active Link</strong>.</p>
 

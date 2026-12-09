@@ -59,7 +59,7 @@
   <article>
     <p class="breadcrumb">Advanced</p>
     <h1>Accessibility</h1>
-    <p class="lead">Giuliomax Menu Builder is designed to support WCAG 2.2 Level AA. Navigation works fully without a mouse, dropdowns are announced to screen readers, and motion can be disabled system-wide.</p>
+    <p class="lead">Giuliomax Menu Builder is designed to support WCAG 2.2 Level AA. With accessibility mode on, the menu works fully without a mouse, dropdowns are announced to screen readers, and motion follows the visitor's system setting.</p>
     <div class="callout note">
       <span class="callout-icon">&#8505;&#65039;</span>
       <div class="callout-body">
@@ -75,6 +75,13 @@
       <a href="#focus">Focus management</a>
       <a href="#motion">Reduced motion</a>
       <a href="#testing">Testing your menu</a>
+    </div>
+
+    <div class="callout note">
+      <span class="callout-icon">ℹ️</span>
+      <div class="callout-body">
+        <p><strong>Turn it on first.</strong> The advanced features on this page are off by default. Open <strong>Menu Builder → Accessibility</strong> and switch on <strong>Accessibility Features (WCAG 2.2 AA)</strong>. You can then fine-tune each option: arrow keys, skip link, focus ring color and thickness, touch target size, and more. Some basics work even when it's off: semantic markup, <code>aria-expanded</code> on dropdowns, the focus trap in the mobile menu, and reduced motion.</p>
+      </div>
     </div>
 
     <h2 id="wcag">WCAG 2.2 AA support</h2>
@@ -101,11 +108,11 @@
         <tbody>
           <tr><td><kbd>Tab</kbd></td><td>Move focus to the next menu item or interactive element.</td></tr>
           <tr><td><kbd>Shift + Tab</kbd></td><td>Move focus to the previous item.</td></tr>
-          <tr><td><kbd>Enter</kbd> / <kbd>Space</kbd></td><td>Activate a link, or open / close a dropdown.</td></tr>
-          <tr><td><kbd>↓</kbd> / <kbd>↑</kbd></td><td>Move focus through items inside an open dropdown or mega menu panel.</td></tr>
+          <tr><td><kbd>Enter</kbd></td><td>Follow the focused link.</td></tr>
+          <tr><td><kbd>↓</kbd> / <kbd>↑</kbd></td><td>On a top-level item, <kbd>↓</kbd> opens its dropdown or mega menu and moves into it. Inside, they move through the links.</td></tr>
           <tr><td><kbd>→</kbd> / <kbd>←</kbd></td><td>Move between top-level items.</td></tr>
           <tr><td><kbd>Escape</kbd></td><td>Close the current dropdown or mega menu panel and return focus to the parent item.</td></tr>
-          <tr><td><kbd>Home</kbd> / <kbd>End</kbd></td><td>Jump to the first / last item in a dropdown list.</td></tr>
+          <tr><td><kbd>Home</kbd> / <kbd>End</kbd></td><td>Jump to the first / last item — in the menu bar or in the open dropdown.</td></tr>
         </tbody>
       </table>
     </div>
@@ -113,18 +120,18 @@
     <h2 id="aria">ARIA attributes</h2>
     <p>The plugin automatically adds the following ARIA attributes to the rendered markup:</p>
     <ul>
-      <li><code>role="navigation"</code> and <code>aria-label</code> on the <code>&lt;nav&gt;</code> element (label matches the menu name in WordPress).</li>
-      <li><code>aria-haspopup="true"</code> and <code>aria-expanded</code> on top-level items that have a dropdown or mega menu.</li>
-      <li><code>aria-controls</code> linking the trigger button to its panel.</li>
+      <li><code>role="navigation"</code> and <code>aria-label</code> on the <code>&lt;nav&gt;</code> element. The label is “Main navigation” by default; change it in <strong>Accessibility → Navigation aria-label</strong>.</li>
+      <li><code>aria-haspopup</code> and <code>aria-expanded</code> on top-level items that open a submenu (<code>"true"</code> for dropdowns, <code>"dialog"</code> for mega menus by default).</li>
+      <li><code>aria-controls</code> and <code>aria-expanded</code> on the hamburger button and the search button.</li>
       <li><code>role="menu"</code> and <code>role="menuitem"</code> inside dropdowns.</li>
       <li><code>aria-current="page"</code> on the item that corresponds to the current page.</li>
     </ul>
-    <p>You do not need to configure any of this — it is applied automatically based on the menu structure.</p>
+    <p>You don't need to add any of this by hand — it is generated from the menu structure.</p>
 
     <h2 id="focus">Focus management</h2>
     <ul>
-      <li>When a dropdown opens, focus moves to the first item inside it.</li>
-      <li>When a dropdown closes (via Escape or by moving focus away), focus returns to the triggering item.</li>
+      <li>When a dropdown is opened with <kbd>↓</kbd>, focus moves to the first link inside it.</li>
+      <li>When a dropdown is closed with <kbd>Escape</kbd>, focus returns to the item that opened it.</li>
       <li>The mobile menu overlay traps focus inside it while open (focus cannot tab outside the panel). Closing the overlay returns focus to the hamburger button.</li>
     </ul>
 

@@ -2,7 +2,7 @@
 
 > Giuliomax Menu Builder is a free, open-source WordPress navigation plugin — mega menus, 50 one-click themes, a footer builder, an announcement bar with countdown, a WooCommerce cart icon, visibility rules and WCAG 2.2 AA accessibility options. Every feature is free: there is no Pro tier. This site is the official documentation.
 
-Key facts: current version is 4.5.0; requires WordPress 5.8+ (6.0+ recommended for Full Site Editing), is tested through WordPress 7.1, and requires PHP 7.4+. Adaptive Theme Sync coordinates standard theme surfaces and accessible colors across desktop and mobile; existing upgraded menus remain opt-in so previously saved mobile colors are preserved. Menus are placed with the `[menux]` shortcode, the native MenuX Gutenberg block, or by mapping classic theme locations. The plugin is distributed on WordPress.org and the source code is on GitHub (github.com/Giulio001/menux-free-version). Documentation is available in English, Italian, German, Spanish, Dutch, Portuguese (BR), Russian and French — language versions live under /it/, /de/, /es/, /nl/, /pt/, /ru/ and /fr/ with the same page names.
+Key facts: current version is 4.5.0; requires WordPress 5.8+ (6.0+ recommended for Full Site Editing), is tested through WordPress 7.1, and requires PHP 7.4+. Adaptive Theme Sync coordinates standard theme surfaces and accessible colors across desktop and mobile; existing upgraded menus remain opt-in so previously saved mobile colors are preserved. Menus are placed with the `[menux]` shortcode, the native MenuX Gutenberg block, or by mapping classic theme locations. The plugin and its GPL source code are distributed on WordPress.org. Documentation is available in English, Italian, German, Spanish, Dutch, Portuguese (BR), Russian and French — language versions live under /it/, /de/, /es/, /nl/, /pt/, /ru/ and /fr/ with the same page names.
 
 ## Getting started
 
@@ -13,7 +13,7 @@ Key facts: current version is 4.5.0; requires WordPress 5.8+ (6.0+ recommended f
 
 ## Features
 
-- [Mega Menu](https://giulio001.github.io/mega-menu.html): full-width panels with up to 4 columns; content types are Link, Heading, Divider, Image, Shortcode and auto-updating Dynamic content; 20 industry presets
+- [Mega Menu](https://giulio001.github.io/mega-menu.html): full-width panels with up to 4 columns; content types are Link, Heading, Divider, Image, Shortcode and auto-updating Dynamic content; each top-level item opens either a dropdown or a mega menu; 28 ready-made presets
 - [Themes & categories](https://giulio001.github.io/themes.html): 50 ready-made themes in 10 style categories, applied in one click and fully customizable
 - [Logo](https://giulio001.github.io/logo.html): desktop, sticky and mobile logo slots with position, shape and size controls
 - [Announcement bar](https://giulio001.github.io/announcement.html): dismissible banner above or below the menu with an optional live countdown timer
@@ -23,14 +23,14 @@ Key facts: current version is 4.5.0; requires WordPress 5.8+ (6.0+ recommended f
 - [Visibility rules](https://giulio001.github.io/visibility.html): show/hide items by role, login state, device, schedule, pages or UTM source — rules combine with AND logic, evaluated server-side
 - [Mobile menus](https://giulio001.github.io/mobile.html): four styles (dropdown, fullscreen, left drawer, right drawer) with hamburger, breakpoint and animation controls
 - [Layout & effects](https://giulio001.github.io/layout.html): sticky header, scroll progress bar, scroll spy, entrance and hover animations
-- [Footer Builder](https://giulio001.github.io/footer.html): standalone multi-column site footer with sections, social icons, newsletter form, legal links and 11 themes
+- [Footer Builder](https://giulio001.github.io/footer.html): standalone multi-column site footer with sections, social icons, newsletter form, legal links and 21 themes
 
 ## Tools & advanced
 
 - [WP integration](https://giulio001.github.io/wp-integration.html): replace classic theme menu locations with MenuX output
 - [Import / Export](https://giulio001.github.io/import-export.html): back up or transfer the full configuration as a JSON file
-- [Accessibility](https://giulio001.github.io/accessibility.html): designed to support WCAG 2.2 AA — keyboard navigation, ARIA, focus appearance, reduced motion, touch targets
-- [Multilingual](https://giulio001.github.io/multilingual.html): per-language item labels with WPML, Polylang, TranslatePress and Multilingual Press, plus automatic RTL support
+- [Accessibility](https://giulio001.github.io/accessibility.html): optional mode designed to support WCAG 2.2 AA — keyboard navigation, ARIA, focus appearance, reduced motion, touch targets
+- [Multilingual](https://giulio001.github.io/multilingual.html): per-language item labels with WPML, Polylang, TranslatePress and Multilingual Press, switched automatically from the page language
 - [FAQ](https://giulio001.github.io/faq.html): compatibility, performance, requirements and troubleshooting answers
 
 ## Comparisons
@@ -45,4 +45,5 @@ Key facts: current version is 4.5.0; requires WordPress 5.8+ (6.0+ recommended f
 
 - [Plugin on WordPress.org](https://wordpress.org/plugins/giuliomax-menu-builder/): download and reviews
 - [Support forum](https://wordpress.org/support/plugin/giuliomax-menu-builder/): official free support
-- [Source code](https://github.com/Giulio001/menux-free-version): GPL repository, bug reports and pull requests welcome
+- [Source code](https://plugins.trac.wordpress.org/browser/giuliomax-menu-builder/): GPL source of every release on WordPress.org
+- [Support forum](https://wordpress.org/support/plugin/giuliomax-menu-builder/): bug reports and questions
