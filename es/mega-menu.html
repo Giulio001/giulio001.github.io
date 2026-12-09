@@ -54,20 +54,36 @@
 <p class="lead">Transforma cualquier elemento del menú en un panel de ancho completo con múltiples columnas, imágenes destacadas, iconos y contenido HTML personalizado.</p>
 <div class="on-this-page">
   <strong>En esta página</strong>
-  <a href="#activar">Activar el megamenú</a>
+  <a href="#activar">Convertir un elemento de primer nivel en megamenú</a>
   <a href="#columnas">Tipos de columna</a>
   <a href="#imagen">Imagen destacada</a>
   <a href="#estilo">Estilo del panel</a>
   <a href="#movil">Comportamiento en móvil</a>
 </div>
 
-<h2 id="activar">Activar el megamenú</h2>
+<h2 id="activar">Convertir un elemento de primer nivel en megamenú</h2>
+<p>Cada elemento de primer nivel abre <strong>o bien</strong> una lista desplegable <strong>o bien</strong> un megamenú, nunca ambos. Lo eliges primero, en el propio elemento:</p>
 <ol class="steps">
-  <li>Ve a <strong>Menu Builder → Megamenú</strong>.</li>
-  <li>En la lista de elementos del menú, activa el interruptor <strong>Megamenú</strong> del elemento que quieres convertir.</li>
-  <li>Haz clic en <strong>＋ Añadir columna</strong> para añadir la primera columna al panel.</li>
-  <li>Configura el contenido de cada columna y guarda el menú.</li>
+  <li>Ve a <strong>Menu Builder → Menu Structure</strong> y haz clic en el elemento para abrirlo.</li>
+  <li>En su sección <strong>Submenu</strong>, elige <strong>Mega menu</strong> (la otra opción es <strong>Dropdown list</strong>).</li>
+  <li>Haz clic en <strong>+ Add columns</strong> para abrir el editor de columnas. Mientras el megamenú no tenga columnas, el elemento funciona como un enlace normal.</li>
+  <li>Añade columnas y contenido, haz clic en <strong>Save Megamenu</strong> y después en <strong>Save Menu</strong>.</li>
 </ol>
+<p>La sección <strong>Mega Menu</strong> de la barra lateral lista todos tus megamenús, con un acceso directo <strong>Edit columns</strong> para cada uno, y contiene los ajustes comunes.</p>
+
+<div class="callout tip">
+  <span class="callout-icon">💡</span>
+  <div class="callout-body">
+    <p><strong>Cambiar de tipo nunca borra nada.</strong> Si el elemento ya tiene subelementos al elegir Mega menu, se conservan pero quedan ocultos para los visitantes, y un aviso lo indica. Haz clic en <strong>Move them into a new column</strong> para convertirlos en enlaces del megamenú con un clic, o en <strong>Delete them</strong>. Funciona igual en sentido contrario.</p>
+  </div>
+</div>
+
+<div class="callout note">
+  <span class="callout-icon">ℹ️</span>
+  <div class="callout-body">
+    <p>Los megamenús solo se aplican a elementos de <strong>primer nivel</strong>, con un máximo de <strong>4 columnas</strong>. El editor de columnas se cierra con <kbd>Esc</kbd> y pregunta antes de descartar cambios sin guardar.</p>
+  </div>
+</div>
 
 <h2 id="columnas">Tipos de columna</h2>
 <p>Cada columna del megamenú puede contener uno de los siguientes tipos de contenido:</p>

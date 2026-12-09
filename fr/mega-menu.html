@@ -64,7 +64,7 @@
     <div class="on-this-page">
       <strong>Sur cette page</strong>
       <a href="#what-is">Qu’est-ce qu’un méga-menu ?</a>
-      <a href="#enable">Activer le méga-menu sur un élément</a>
+      <a href="#enable">Transformer un élément de premier niveau en méga-menu</a>
       <a href="#columns">Ajouter et organiser les colonnes</a>
       <a href="#content">Types de contenu des colonnes</a>
       <a href="#appearance">Apparence par élément</a>
@@ -76,21 +76,29 @@
     <h2 id="what-is">Qu’est-ce qu’un méga-menu ?</h2>
     <p>Un menu déroulant WordPress classique affiche une simple liste verticale de sous-éléments. Un <strong>méga-menu</strong>, lui, ouvre un large panneau pouvant contenir plusieurs colonnes, des titres de section, des icônes et des images. On le retrouve fréquemment sur les grands sites e-commerce et les portails riches en contenu.</p>
 
-    <h2 id="enable">Activer le méga-menu sur un élément de premier niveau</h2>
-    <ol class="steps">
-      <li>Ouvrez <strong>Menu Builder → ⚡ Mega Menu</strong> dans la barre latérale d’administration.</li>
-      <li>La liste des éléments affiche un badge d’état <strong>ON/OFF</strong> pour chaque élément de navigation de premier niveau.</li>
-      <li>Cliquez sur <strong>＋ Activer le méga-menu</strong> sur l’élément que vous souhaitez convertir.</li>
-      <li>Cliquez sur <strong>⚡ Modifier les colonnes ▶</strong> pour ouvrir la fenêtre de l’éditeur de colonnes.</li>
-      <li>Ajoutez des colonnes, remplissez-les de blocs de contenu, puis fermez la fenêtre et enregistrez.</li>
-    </ol>
+    <h2 id="enable">Transformer un élément de premier niveau en méga-menu</h2>
+<p>Chaque élément de premier niveau ouvre <strong>soit</strong> une liste déroulante, <strong>soit</strong> un méga-menu — jamais les deux. Vous le choisissez d’abord, dans l’élément lui-même :</p>
+<ol class="steps">
+  <li>Allez dans <strong>Menu Builder → Menu Structure</strong> et cliquez sur l’élément pour l’ouvrir.</li>
+  <li>Dans sa section <strong>Submenu</strong>, choisissez <strong>Mega menu</strong> (l’autre option est <strong>Dropdown list</strong>).</li>
+  <li>Cliquez sur <strong>+ Add columns</strong> pour ouvrir l’éditeur de colonnes. Tant que le méga-menu n’a pas de colonne, l’élément se comporte comme un simple lien.</li>
+  <li>Ajoutez colonnes et contenus, cliquez sur <strong>Save Megamenu</strong>, puis sur <strong>Save Menu</strong>.</li>
+</ol>
+<p>La section <strong>Mega Menu</strong> de la barre latérale liste tous vos méga-menus, avec un raccourci <strong>Edit columns</strong> pour chacun, et regroupe les réglages communs.</p>
 
-    <div class="callout note">
-      <span class="callout-icon">ℹ️</span>
-      <div class="callout-body">
-        <p>Les méga-menus ne peuvent s’appliquer qu’aux éléments de <strong>premier niveau</strong>. Les sous-éléments sont disposés à l’intérieur des colonnes, et non sous forme de menus déroulants imbriqués. Chaque élément accepte au maximum <strong>4 colonnes</strong>.</p>
-      </div>
-    </div>
+<div class="callout tip">
+  <span class="callout-icon">💡</span>
+  <div class="callout-body">
+    <p><strong>Changer de type ne supprime jamais rien.</strong> Si l’élément a déjà des sous-éléments quand vous choisissez Mega menu, ils sont conservés mais masqués aux visiteurs, et un message le signale. Cliquez sur <strong>Move them into a new column</strong> pour en faire des liens du méga-menu en un clic, ou sur <strong>Delete them</strong>. Cela fonctionne aussi dans l’autre sens.</p>
+  </div>
+</div>
+
+<div class="callout note">
+  <span class="callout-icon">ℹ️</span>
+  <div class="callout-body">
+    <p>Les méga-menus ne s’appliquent qu’aux éléments de <strong>premier niveau</strong>, avec <strong>4 colonnes</strong> au maximum. L’éditeur de colonnes se ferme avec <kbd>Échap</kbd> et demande confirmation avant d’abandonner des modifications non enregistrées.</p>
+  </div>
+</div>
 
     <h2 id="columns">Ajouter et organiser les colonnes</h2>
     <p>Dans la fenêtre de l’éditeur de colonnes, vous pouvez :</p>

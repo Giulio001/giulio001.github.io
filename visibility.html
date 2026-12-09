@@ -73,11 +73,11 @@
     </div>
 
     <h2 id="how">How visibility rules work</h2>
-    <p>Each menu item has its own set of visibility rules. Rules are configured inside <strong>Menu Builder → Menu Structure</strong> — click any item in the list to expand its options and look for the <strong>Visibility</strong> dropdown and the <strong>Advanced conditions</strong> section.</p>
+    <p>Each menu item has its own set of visibility rules. Rules are configured inside <strong>Menu Builder → Menu Structure</strong> — click any item in the list to open it. The <strong>Who sees it</strong> dropdown is in the item’s <strong>Visibility</strong> section; everything else is in the collapsed <strong>Advanced</strong> section, whose header shows how many settings are active (for example “2 active”).</p>
     <p>By default, all items are visible to everyone. As soon as you set a rule, the item is only shown to visitors that match that condition. Multiple rule types are combined with <strong>AND</strong> logic — all enabled rules must match for the item to appear.</p>
 
-    <h2 id="user-role">Visibility dropdown (role &amp; login)</h2>
-    <p>Each item has a single <strong>Visibility</strong> dropdown where you pick one of the following:</p>
+    <h2 id="user-role">Who sees it (role &amp; login)</h2>
+    <p>Each item has a single <strong>Who sees it</strong> dropdown where you pick one of the following:</p>
 
     <div class="table-wrap">
       <table>
@@ -94,15 +94,15 @@
     <div class="callout tip">
       <span class="callout-icon">💡</span>
       <div class="callout-body">
-        <p>Custom roles added by other plugins (e.g. WooCommerce’s “Shop Manager” or “Customer”) appear in the dropdown automatically. To target <strong>several</strong> roles at once, use the <strong>Roles</strong> field in the Advanced conditions instead (enter a comma-separated list, e.g. <code>editor,author</code> — the item shows only to users who have one of those roles).</p>
+        <p>Custom roles added by other plugins (e.g. WooCommerce’s “Shop Manager” or “Customer”) appear in the dropdown automatically. To target <strong>several</strong> roles at once, tick them under <strong>Logged-in users only see it if they have one of these roles</strong> in the Advanced section — the item shows only to logged-in users who have one of the ticked roles. Guests are not affected by this setting.</p>
       </div>
     </div>
 
     <h2 id="device">Device</h2>
-    <p>In the Advanced conditions, show or hide an item based on the visitor’s device type:</p>
+    <p>In the Advanced section, the <strong>Device</strong> dropdown shows or hides an item based on the visitor’s device type:</p>
     <ul>
       <li><strong>All devices</strong> — default.</li>
-      <li><strong>Mobile only</strong> — shown only on phones/tablets, hidden on desktop.</li>
+      <li><strong>Phones and tablets only</strong> — hidden on desktop.</li>
       <li><strong>Desktop only</strong> — shown only on desktop, hidden on mobile.</li>
     </ul>
 
@@ -114,13 +114,13 @@
     </div>
 
     <h2 id="schedule">Schedule &amp; time</h2>
-    <p>Two independent scheduling controls are available in the Advanced conditions.</p>
+    <p>Two independent scheduling controls are available in the Advanced section, under <strong>Schedule</strong>.</p>
 
     <h3>Date range</h3>
-    <p>Set a <strong>Start date/time</strong> and/or <strong>End date/time</strong>. The item is only visible between those moments (inclusive). Leave either field empty for an open-ended range — useful for scheduling a promotional link to appear and disappear automatically.</p>
+    <p>Set <strong>Show from</strong> and/or <strong>Until</strong> (date and time). The item is only visible between those moments (inclusive). Leave either field empty for an open-ended range — useful for scheduling a promotional link to appear and disappear automatically.</p>
 
     <h3>Daily time window</h3>
-    <p>Set a <strong>From</strong> and <strong>To</strong> time (HH:MM). The item is only visible during that window each day. Example: show a “Live support” link only between 09:00 and 18:00.</p>
+    <p>Set <strong>Every day from</strong> and <strong>to</strong> with the time pickers. The item is only visible during that window each day; a window like 22:00 to 02:00 crosses midnight. Example: show a “Live support” link only between 09:00 and 18:00.</p>
 
     <div class="callout warn">
       <span class="callout-icon">⚠️</span>
@@ -139,8 +139,8 @@
     <h2 id="login">Page &amp; campaign targeting</h2>
     <p>Two more conditions round out the Advanced section:</p>
     <ul>
-      <li><strong>Pages</strong> — restrict the item to specific pages by entering their page IDs (comma-separated).</li>
-      <li><strong>UTM source</strong> — show the item only when the visitor arrives with a matching <code>utm_source</code> query parameter. Useful for tailoring the menu to a specific marketing campaign.</li>
+      <li><strong>Only on these pages</strong> — tick the pages where the item should appear. A filter box helps you find them; with nothing ticked, the item shows on every page.</li>
+      <li><strong>Campaign (utm_source)</strong> — show the item only when the visitor arrives with a matching <code>utm_source</code> query parameter. Useful for tailoring the menu to a specific marketing campaign.</li>
     </ul>
 
     <h2 id="combining">Combining rules</h2>

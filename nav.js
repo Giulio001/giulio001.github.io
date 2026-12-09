@@ -554,7 +554,7 @@
         <div class="sidebar-logo">
           <a href="index.html">Giuliomax Menu Builder</a>
           <div class="sidebar-logo-meta">
-            <span class="version">v3.9.7</span>
+            <span class="version">v4.5.0</span>
             <div class="lang-switch">
               <button type="button" class="lang-toggle" aria-label="Switch language">${FLAG[lang] || ''} ${NATIVE[lang] || lang.toUpperCase()} &#9662;</button>
             </div>

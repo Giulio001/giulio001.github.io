@@ -65,7 +65,7 @@
     <div class="on-this-page">
       <strong>On this page</strong>
       <a href="#what-is">What is a mega menu?</a>
-      <a href="#enable">Enabling mega menu on an item</a>
+      <a href="#enable">Turning an item into a mega menu</a>
       <a href="#columns">Adding and arranging columns</a>
       <a href="#content">Column content types</a>
       <a href="#appearance">Per-item appearance</a>
@@ -77,19 +77,27 @@
     <h2 id="what-is">What is a mega menu?</h2>
     <p>A standard WordPress dropdown shows a single vertical list of sub-items. A <strong>mega menu</strong> opens a wide panel that can contain multiple columns, section headings, icons, and images. It is common on large e-commerce sites and content-heavy portals.</p>
 
-    <h2 id="enable">Enabling the mega menu on a top-level item</h2>
+    <h2 id="enable">Turning a top-level item into a mega menu</h2>
+    <p>Every top-level item opens <strong>either</strong> a dropdown list <strong>or</strong> a mega menu — never both. You choose this first, in the item itself:</p>
     <ol class="steps">
-      <li>Go to <strong>Menu Builder → ⚡ Mega Menu</strong> in the admin sidebar.</li>
-      <li>The item list shows <strong>ON/OFF</strong> status badges for each first-level nav item.</li>
-      <li>Click <strong>＋ Enable Mega Menu</strong> on the item you want to convert.</li>
-      <li>Click <strong>⚡ Edit Columns ▶</strong> to open the column editor modal.</li>
-      <li>Add columns, populate them with content blocks, then close the modal and save.</li>
+      <li>Go to <strong>Menu Builder → Menu Structure</strong> and click the item to open it.</li>
+      <li>In its <strong>Submenu</strong> section, choose <strong>Mega menu</strong> (the other option is <strong>Dropdown list</strong>).</li>
+      <li>Click <strong>+ Add columns</strong> to open the column editor. Until the mega menu has a column, the item works as a plain link.</li>
+      <li>Add columns and content, click <strong>Save Megamenu</strong>, then <strong>Save Menu</strong>.</li>
     </ol>
+    <p>The <strong>Mega Menu</strong> section of the sidebar lists all your mega menus, with an <strong>Edit columns</strong> shortcut for each, and holds the settings shared by all of them.</p>
+
+    <div class="callout tip">
+      <span class="callout-icon">💡</span>
+      <div class="callout-body">
+        <p><strong>Switching type never deletes anything.</strong> If an item already has dropdown sub-items when you choose Mega menu, they are kept but hidden from visitors, and a note says so. Click <strong>Move them into a new column</strong> to turn them into mega menu links in one click, or <strong>Delete them</strong>. The same works the other way round for a mega menu you switch back to a dropdown.</p>
+      </div>
+    </div>
 
     <div class="callout note">
       <span class="callout-icon">ℹ️</span>
       <div class="callout-body">
-        <p>Mega menus can only be applied to <strong>top-level</strong> items. Sub-items are arranged inside columns, not as nested dropdowns. A maximum of <strong>4 columns</strong> is supported per item.</p>
+        <p>Mega menus can only be applied to <strong>top-level</strong> items. Links are arranged inside columns, not as nested dropdowns. A maximum of <strong>4 columns</strong> is supported per item. The column editor closes with <kbd>Esc</kbd> and asks before discarding unsaved changes.</p>
       </div>
     </div>
 
@@ -175,14 +183,14 @@
 
     <h2 id="mobile">Mobile behavior</h2>
     <p>On mobile, tapping a mega menu item slides in a dedicated full-screen panel with a ← back button at the top — giving the experience a native app feel. Per-item background colors and fonts are neutralised on mobile so the links always render with the same clean style as the rest of the mobile menu.</p>
-    <p>You can set the mobile behavior per item in the Mega Menu panel:</p>
+    <p>You choose the mobile behavior for all mega menus in the <strong>Mega Menu</strong> panel (<strong>Mobile Layout</strong>):</p>
     <ul>
       <li><strong>Visible on mobile</strong> — uses the push-navigation panel described above.</li>
       <li><strong>Hidden on mobile</strong> — the mega panel is not rendered on small screens.</li>
     </ul>
 
     <h2 id="global">Global settings</h2>
-    <p>These settings are found at the top of the <strong>⚡ Mega Menu</strong> panel and apply site-wide:</p>
+    <p>These settings are found at the top of the <strong>Mega Menu</strong> panel and apply site-wide:</p>
 
     <div class="table-wrap">
       <table>
@@ -190,7 +198,7 @@
         <tbody>
           <tr>
             <td><strong>Full width</strong></td>
-            <td>Per-item checkbox that makes this panel span the full viewport width.</td>
+            <td>Per-item checkbox, next to <strong>Edit columns</strong> in the item’s Submenu section, that makes the panel span the full viewport width.</td>
           </tr>
           <tr>
             <td><strong>Default link / heading / accent colors</strong></td>

@@ -55,21 +55,34 @@
 
 <p style="margin:2rem 0 2.5rem;"><img src="/assets/img/mega-menu.svg" width="880" height="420" alt="Esempio di mega menu a più colonne" style="display:block;width:100%;max-width:880px;height:auto;margin:0 auto;border:1px solid #e5e7eb;border-radius:12px;"></p>
 
-<div class="on-this-page"><strong>In questa pagina</strong><a href="#what-is">Cos'è un mega menu?</a><a href="#enable">Attivare il mega menu su una voce</a><a href="#columns">Aggiungere e organizzare le colonne</a><a href="#content">Tipi di contenuto delle colonne</a><a href="#appearance">Aspetto del pannello</a><a href="#presets">Preset</a><a href="#mobile">Comportamento su mobile</a><a href="#global">Impostazioni globali</a></div>
+<div class="on-this-page"><strong>In questa pagina</strong><a href="#what-is">Cos'è un mega menu?</a><a href="#enable">Trasformare una voce di primo livello in mega menu</a><a href="#columns">Aggiungere e organizzare le colonne</a><a href="#content">Tipi di contenuto delle colonne</a><a href="#appearance">Aspetto del pannello</a><a href="#presets">Preset</a><a href="#mobile">Comportamento su mobile</a><a href="#global">Impostazioni globali</a></div>
 
 <h2 id="what-is">Cos'è un mega menu?</h2>
 <p>Un mega menu è un pannello a dropdown di grandi dimensioni che si apre al passaggio del mouse (o al tocco su mobile) su una voce di menu di primo livello. A differenza di un dropdown standard — che mostra una singola colonna di link — un mega menu può contenere più colonne con contenuti eterogenei: link di navigazione, intestazioni di sezione, immagini promozionali, form di ricerca, shortcode e qualsiasi altro elemento HTML supportato da WordPress.</p>
 
-<h2 id="enable">Attivare il mega menu su una voce di primo livello</h2>
+<h2 id="enable">Trasformare una voce di primo livello in mega menu</h2>
+<p>Ogni voce di primo livello apre <strong>o</strong> un menu a tendina <strong>o</strong> un mega menu, mai entrambi. Lo scegli per prima cosa, nella voce stessa:</p>
 <ol class="steps">
-  <li>Vai su <strong>Menu Builder → Voci</strong>.</li>
-  <li>Fai clic sulla voce di primo livello su cui vuoi abilitare il mega menu.</li>
-  <li>Nel pannello delle impostazioni della voce, attiva l'interruttore <strong>Mega menu</strong>.</li>
-  <li>Fai clic su <strong>Modifica mega menu</strong> per aprire l'editor del pannello.</li>
-  <li>Aggiungi colonne e contenuti (vedi sezioni seguenti), quindi salva.</li>
+  <li>Vai in <strong>Menu Builder → Menu Structure</strong> e clicca sulla voce per aprirla.</li>
+  <li>Nella sezione <strong>Submenu</strong> scegli <strong>Mega menu</strong> (l'altra opzione è <strong>Dropdown list</strong>, il menu a tendina).</li>
+  <li>Clicca <strong>+ Add columns</strong> per aprire l'editor delle colonne. Finché il mega menu non ha colonne, la voce funziona come un semplice link.</li>
+  <li>Aggiungi colonne e contenuti, clicca <strong>Save Megamenu</strong> e poi <strong>Save Menu</strong>.</li>
 </ol>
+<p>La sezione <strong>Mega Menu</strong> della barra laterale elenca tutti i tuoi mega menu, con il collegamento <strong>Edit columns</strong> per ciascuno, e contiene le impostazioni comuni.</p>
 
-<div class="callout note"><span class="callout-icon">ℹ️</span><div class="callout-body"><p>Il mega menu è disponibile solo per le voci di <strong>primo livello</strong>. Le voci nidificate all'interno di un mega menu non possono avere a loro volta un mega menu. Il numero massimo di colonne per pannello è <strong>4</strong>.</p></div></div>
+<div class="callout tip">
+  <span class="callout-icon">💡</span>
+  <div class="callout-body">
+    <p><strong>Cambiare tipo non cancella nulla.</strong> Se la voce ha già delle sotto-voci quando scegli Mega menu, vengono conservate ma nascoste ai visitatori, e un avviso lo segnala. Clicca <strong>Move them into a new column</strong> per trasformarle in link del mega menu con un clic, oppure <strong>Delete them</strong>. Lo stesso vale al contrario per un mega menu che riporti a menu a tendina.</p>
+  </div>
+</div>
+
+<div class="callout note">
+  <span class="callout-icon">ℹ️</span>
+  <div class="callout-body">
+    <p>Il mega menu si applica solo alle voci di <strong>primo livello</strong>, con al massimo <strong>4 colonne</strong>. L'editor delle colonne si chiude con <kbd>Esc</kbd> e chiede conferma prima di scartare modifiche non salvate.</p>
+  </div>
+</div>
 
 <h2 id="columns">Aggiungere e organizzare le colonne</h2>
 <p>Nell'editor del mega menu puoi gestire le colonne con le seguenti azioni:</p>

@@ -59,6 +59,13 @@
 
 <h2 id="how">Come funzionano le regole di visibilità</h2>
 <p>Le regole di visibilità si applicano a livello di singola voce di menu. Per ogni voce puoi definire una o più condizioni: la voce viene mostrata solo se <strong>tutte</strong> le condizioni attive sono soddisfatte contemporaneamente (logica AND).</p>
+
+<div class="callout tip">
+  <span class="callout-icon">💡</span>
+  <div class="callout-body">
+    <p><strong>Dalla versione 4.5</strong> le condizioni si trovano nella sezione <strong>Advanced</strong> di ogni voce, che mostra quante impostazioni sono attive. Le pagine si scelgono da un elenco con filtro, i ruoli con caselle di spunta, gli orari con campi orario; l'opzione dispositivo si chiama <em>Phones and tablets only</em>.</p>
+  </div>
+</div>
 <p>Se nessuna regola è configurata, la voce è sempre visibile a tutti i visitatori. Le regole vengono valutate lato server al momento del rendering del menu, quindi non c'è alcun contenuto nascosto nel DOM che un utente potrebbe scoprire ispezionando il codice sorgente.</p>
 
 <h2 id="user-role">Menu a tendina Visibilità (ruolo e login)</h2>
@@ -99,7 +106,7 @@
 <h2 id="login">Pagina e campagna</h2>
 <p>Per casi d'uso più avanzati, puoi mostrare voci di menu condizionalmente in base alla pagina corrente o ai parametri UTM della campagna:</p>
 <ul>
-  <li><strong>Pagine specifiche</strong> — mostra la voce solo quando l'utente si trova su determinate pagine (per ID o slug).</li>
+  <li><strong>Pagine specifiche</strong> — spunta le pagine in cui mostrare la voce (c'è un filtro per trovarle). Se non ne spunti nessuna, la voce compare ovunque.</li>
   <li><strong>Sorgente UTM</strong> — mostra la voce solo quando l'URL contiene un parametro UTM specifico (es. <code>utm_source=newsletter</code>).</li>
 </ul>
 

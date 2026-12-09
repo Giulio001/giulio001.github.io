@@ -56,7 +56,7 @@
 <div class="on-this-page">
   <strong>Auf dieser Seite</strong>
   <a href="#what-is">Was ist ein Mega-Menü?</a>
-  <a href="#enable">Mega-Menü aktivieren</a>
+  <a href="#enable">Einen Menüpunkt der obersten Ebene in ein Mega-Menü verwandeln</a>
   <a href="#columns">Spalten hinzufügen und anordnen</a>
   <a href="#content">Spalteninhaltstypen</a>
   <a href="#appearance">Individuelle Darstellung</a>
@@ -66,18 +66,30 @@
 </div>
 <h2 id="what-is">Was ist ein Mega-Menü?</h2>
 <p>Ein Standard-WordPress-Dropdown zeigt eine einfache vertikale Liste von Unterelementen. Ein <strong>Mega-Menü</strong> öffnet ein breites Panel, das mehrere Spalten, Abschnittsüberschriften, Icons und Bilder enthalten kann. Es ist auf großen E-Commerce-Websites und inhaltsschweren Portalen weit verbreitet.</p>
-<h2 id="enable">Mega-Menü für einen Menüpunkt aktivieren</h2>
+<h2 id="enable">Einen Menüpunkt der obersten Ebene in ein Mega-Menü verwandeln</h2>
+<p>Jeder Menüpunkt der obersten Ebene öffnet <strong>entweder</strong> eine Dropdown-Liste <strong>oder</strong> ein Mega-Menü – nie beides. Das legst du zuerst im Menüpunkt selbst fest:</p>
 <ol class="steps">
-  <li>Gehe zu <strong>Menu Builder → ⚡ Mega-Menü</strong> in der Admin-Leiste.</li>
-  <li>Die Elementliste zeigt für jeden Menüpunkt der ersten Ebene <strong>EIN/AUS</strong>-Status-Badges.</li>
-  <li>Klicke bei dem gewünschten Element auf <strong>＋ Mega-Menü aktivieren</strong>.</li>
-  <li>Klicke auf <strong>⚡ Spalten bearbeiten ▶</strong>, um den Spalten-Editor zu öffnen.</li>
-  <li>Spalten hinzufügen, mit Inhalten befüllen, Modal schließen und speichern.</li>
+  <li>Öffne <strong>Menu Builder → Menu Structure</strong> und klicke auf den Menüpunkt.</li>
+  <li>Wähle im Abschnitt <strong>Submenu</strong> die Option <strong>Mega menu</strong> (die andere Option ist <strong>Dropdown list</strong>).</li>
+  <li>Klicke auf <strong>+ Add columns</strong>, um den Spalten-Editor zu öffnen. Solange das Mega-Menü keine Spalte hat, verhält sich der Punkt wie ein normaler Link.</li>
+  <li>Füge Spalten und Inhalte hinzu, klicke auf <strong>Save Megamenu</strong> und dann auf <strong>Save Menu</strong>.</li>
 </ol>
+<p>Der Bereich <strong>Mega Menu</strong> in der Seitenleiste listet alle deine Mega-Menüs mit einer Verknüpfung <strong>Edit columns</strong> auf und enthält die gemeinsamen Einstellungen.</p>
+
+<div class="callout tip">
+  <span class="callout-icon">💡</span>
+  <div class="callout-body">
+    <p><strong>Ein Wechsel des Typs löscht nichts.</strong> Hat der Punkt bereits Unterpunkte, wenn du Mega menu wählst, bleiben sie erhalten, werden Besuchern aber nicht angezeigt – ein Hinweis macht darauf aufmerksam. Mit <strong>Move them into a new column</strong> werden sie mit einem Klick zu Links im Mega-Menü, mit <strong>Delete them</strong> entfernst du sie. Umgekehrt funktioniert es genauso.</p>
+  </div>
+</div>
+
 <div class="callout note">
   <span class="callout-icon">ℹ️</span>
-  <div class="callout-body"><p>Mega-Menüs können nur für <strong>Elemente der obersten Ebene</strong> aktiviert werden. Unterelemente werden in Spalten angeordnet, nicht als verschachtelte Dropdowns. Pro Element werden maximal <strong>4 Spalten</strong> unterstützt.</p></div>
+  <div class="callout-body">
+    <p>Mega-Menüs gibt es nur für Punkte der <strong>obersten Ebene</strong>, mit höchstens <strong>4 Spalten</strong>. Der Spalten-Editor schließt sich mit <kbd>Esc</kbd> und fragt nach, bevor ungespeicherte Änderungen verworfen werden.</p>
+  </div>
 </div>
+
 <h2 id="columns">Spalten hinzufügen und anordnen</h2>
 <p>Im Spalten-Editor-Modal kannst du:</p>
 <ul>
